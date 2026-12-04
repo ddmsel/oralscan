@@ -1,0 +1,14 @@
+# data and outputs are never committed
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.jpg
+*.png
+*.stl
+*.zip
+*.csv
+study/
+iop_v2/
+__pycache__/
